@@ -9,6 +9,7 @@
 * Things that fly
 * Music
 * Sports (Climbing, Parkour, Martial Arts)
+* Hiking, Outdoors, Open Street Maps
 * Languages (Chinese, Japanese, Russian)
 * Cognition, Artificial Intelligence
 * Programming Languages
